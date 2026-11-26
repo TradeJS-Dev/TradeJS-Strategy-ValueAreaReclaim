@@ -1,6 +1,6 @@
 {
   "name": "@tradejs/strategy-value-area-reclaim",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Looks for price to return to the range where most recent trading volume was concentrated.",
   "type": "module",
   "packageManager": "yarn@4.13.0",
